@@ -1810,7 +1810,7 @@ hash = "359bee5c7a36ba751976b3f8e47d2a3fdf9b3a8fd40d0efdb6fe94e1a007b995"
 
 [[files]]
 file = "config/jei/client/jei-client.ini"
-hash = "cdadcf027b25930a10d7aa888883e78d0e3b1b46fb75b7982022130d9bb75d54"
+hash = "e335b70471b1d76a2f9548f216e6fc7251e31395b631b4189e008e24e95c1662"
 
 [[files]]
 file = "config/jei/client/jei-debug.ini"
@@ -2988,7 +2988,7 @@ metafile = true
 
 [[files]]
 file = "configureddefaults/options.txt"
-hash = "8dbb20b60c29e5be4741f1086315e44e069c9ee5f8e0d854880884e35b8643cc"
+hash = "436e24190786b87c38d74637c5c0ec98ecc74fe3bac540447aa7d3629aa00e32"
 
 [[files]]
 file = "configureddefaults/servers.dat"
