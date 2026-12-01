@@ -2982,12 +2982,17 @@ file = "configureddefaults/config/xaerohud.txt"
 hash = "6de57f88c55043cfafb952219205e2080da514284c822a277cd9f1ef804f0def"
 
 [[files]]
+file = "configureddefaults/distanthorizons.pw.toml"
+hash = "62bd66ec8b618e15c4750ebf244f9b603debf4bd8a7bc12ffc8c251b7b3c06f5"
+metafile = true
+
+[[files]]
 file = "configureddefaults/options.txt"
 hash = "8dbb20b60c29e5be4741f1086315e44e069c9ee5f8e0d854880884e35b8643cc"
 
 [[files]]
 file = "configureddefaults/servers.dat"
-hash = "50d6ec733565f9bef12379e697797b9541c5eacf421b0104685d127023f4932c"
+hash = "61f8b62442101581d4da1dec14a0d1e908d6e9cb4d4b0aa0945bffebb873de08"
 
 [[files]]
 file = "defaultconfigs/CoroUtil/General.toml"
@@ -7971,7 +7976,7 @@ metafile = true
 
 [[files]]
 file = "server-icon.pw.toml"
-hash = "f7c32c3b43076a809951b99683cd7871c8a81de87163f358f3b3710f9012cc66"
+hash = "a76211686b7c6df00a1eccd11d841dc452c688456707ea6bc33694371c9b407a"
 metafile = true
 
 [[files]]
