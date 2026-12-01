@@ -7,11 +7,10 @@
 # Exclude github file
 .nojekyll
 
-# Exclude manual github includes
+# Exclude manual github includes (So Packwiz can grab and dedicate a server/client side)
 /configureddefaults/config/DistantHorizons.toml
 /server.properties
 /server-icon.png
 
 # Excludes windows folder icon config
 desktop.ini
-
