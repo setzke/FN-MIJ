@@ -5941,6 +5941,11 @@ hash = "5f223432c39d455787831cebdb996b81e8ea0d9ed3349aab84913c39378c2d14"
 metafile = true
 
 [[files]]
+file = "mods/controlify-forgified.pw.toml"
+hash = "3d6a1212aa309f84e18987ab5f243dab78ab94692c2dde4a8c6e0be0a6297d22"
+metafile = true
+
+[[files]]
 file = "mods/controlling.pw.toml"
 hash = "1e56f528d8e21b0cf9c52c3d6deea2a4eafa408170b39a070195dbf66617f373"
 metafile = true
@@ -7323,6 +7328,11 @@ metafile = true
 [[files]]
 file = "mods/scholar.pw.toml"
 hash = "4fd48a95f80ef2750113a9d15e20dbde28d3c6c597b6755916cf3972ac612692"
+metafile = true
+
+[[files]]
+file = "mods/screencopy.pw.toml"
+hash = "e716089ce8ebc3a10d4c0c2231636d3b52691af846ac0f398ed56b9701a82363"
 metafile = true
 
 [[files]]
