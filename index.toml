@@ -2992,7 +2992,7 @@ hash = "436e24190786b87c38d74637c5c0ec98ecc74fe3bac540447aa7d3629aa00e32"
 
 [[files]]
 file = "configureddefaults/servers.dat"
-hash = "d2a8d01d9cd39a5f389a5cf37a5b43a8d000c57510b5f562162b9209c50e1884"
+hash = "c07ba6928aabec8dffd4a58fc7ee4e2d0c9b1bcf60be6b7b29232d8f4a76f182"
 
 [[files]]
 file = "defaultconfigs/CoroUtil/General.toml"
