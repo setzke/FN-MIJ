@@ -2982,11 +2982,6 @@ file = "configureddefaults/config/xaerohud.txt"
 hash = "6de57f88c55043cfafb952219205e2080da514284c822a277cd9f1ef804f0def"
 
 [[files]]
-file = "configureddefaults/distanthorizons.pw.toml"
-hash = "62bd66ec8b618e15c4750ebf244f9b603debf4bd8a7bc12ffc8c251b7b3c06f5"
-metafile = true
-
-[[files]]
 file = "configureddefaults/options.txt"
 hash = "436e24190786b87c38d74637c5c0ec98ecc74fe3bac540447aa7d3629aa00e32"
 
@@ -8034,7 +8029,3 @@ metafile = true
 file = "shaderpacks/supplementaries-compat.pw.toml"
 hash = "b61ae0df078cdd9961fd91013c707373ad84dd30df1bf9386626ae1b6c553260"
 metafile = true
-
-[[files]]
-file = "unsup.ini"
-hash = "6ad2cc7e7341b492668946a3c800035f9a2300908de7dcd273cd60c38f6b2935"
